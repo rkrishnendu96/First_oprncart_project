@@ -1,0 +1,39 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="1" time="3.7547309999999996">
+<testsuite name="web\registration-flow.spec.ts" timestamp="2026-12-10T13:55:52.461Z" hostname="chromium" tests="1" failures="0" skipped="0" time="1.298" errors="1">
+<testcase name="User registration flow test @master @sanity @regression @web" classname="web\registration-flow.spec.ts" time="1.298">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\web-registration-flow-User-3c125-aster-sanity-regression-web-chromium\video.webm]]
+
+[[ATTACHMENT|..\test-results\web-registration-flow-User-3c125-aster-sanity-regression-web-chromium\error-context.md]]
+]]>
+</system-out>
+<error message="page.goto: net::ERR_CONNECTION_REFUSED at http://localhost/opencart/upload/" type="Error">
+<![CDATA[  [chromium] › web\registration-flow.spec.ts:18:1 › User registration flow test @master @sanity @regression @web 
+
+    Error: page.goto: net::ERR_CONNECTION_REFUSED at http://localhost/opencart/upload/
+    Call log:
+      - navigating to "http://localhost/opencart/upload/", waiting until "load"
+
+
+       at ..\fixtures\pageFixtures.ts:25
+
+      23 | export const test = base.extend<PageFixtures>({
+      24 |     homePage: async ({ page }, use) => {
+    > 25 |         await page.goto(APP_URL);
+         |                    ^
+      26 |         await use(new HomePage(page));
+      27 |     },
+      28 |     registrationPage: async ({ page }, use) => {
+        at Object.homePage (C:\Automation\Playwright-opencart-AI\fixtures\pageFixtures.ts:25:20)
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\web-registration-flow-User-3c125-aster-sanity-regression-web-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\web-registration-flow-User-3c125-aster-sanity-regression-web-chromium\error-context.md
+]]>
+</error>
+</testcase>
+</testsuite>
+</testsuites>
